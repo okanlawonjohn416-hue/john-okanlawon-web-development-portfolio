@@ -28,7 +28,7 @@ PrimeEstate is an original responsive real-estate website concept created as a w
 - Live result count and empty-search state.
 - Property detail buttons that prefill the enquiry message.
 - Accessible labels, descriptive image alternatives and reduced-motion support.
-- Demo contact form that prepares an email using the visitor's email application; no form submissions are stored.
+- Demo enquiry form with a confirmation message; it does not send or store visitor information.
 
 ## Project files
 
