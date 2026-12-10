@@ -66,15 +66,7 @@ document.querySelectorAll(".details-button").forEach((button) => {
 document.getElementById("contactForm").addEventListener("submit", (event) => {
   event.preventDefault();
   const form = event.currentTarget;
-  const data = new FormData(form);
-  const subject = encodeURIComponent("PrimeEstate demo enquiry");
-  const body = encodeURIComponent(
-    "Name: " + data.get("name") +
-    "\nEmail: " + data.get("email") +
-    "\nInterest: " + data.get("interest") +
-    "\nMessage: " + data.get("message")
-  );
   document.getElementById("formNote").textContent =
-    "Your email app should open with a prepared demo enquiry. This demonstration does not store submissions.";
-  window.location.href = "mailto:hello@example.com?subject=" + subject + "&body=" + body;
+    "Thank you! This is a portfolio demonstration, so your information was not sent or stored.";
+  form.reset();
 });
